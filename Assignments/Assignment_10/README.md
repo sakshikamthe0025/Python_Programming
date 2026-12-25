@@ -16,8 +16,8 @@ Python Programming
 
 File Naming Convention :
 
-- Assignment10_1.c
-- Assignment10_2.c
-- Assignment10_3.c
-- Assignment10_4.c
-- Assignment10_5.c
+- Assignment10_1.py
+- Assignment10_2.py
+- Assignment10_3.py
+- Assignment10_4.py
+- Assignment10_5.py
